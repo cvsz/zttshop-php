@@ -6,12 +6,12 @@
     "homepage": "https://github.com/cvsz/zttshop-php",
     "autoload": {
         "psr-4": {
-            "Aftwork\\\\TiktokShop\\\\": "src/"
+            "Aftwork\\TiktokShop\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "Test\\\\": "tests/"
+            "Test\\": "tests/"
         }
     },
     "authors": [
