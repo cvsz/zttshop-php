@@ -24,5 +24,11 @@ jobs:
       - name: Install dependencies
         run: composer install --no-interaction --prefer-dist
 
+      - name: Validate Composer metadata
+        run: composer validate --strict
+
+      - name: Audit locked dependencies
+        run: composer audit --locked --no-interaction
+
       - name: Run unit tests
         run: composer test
