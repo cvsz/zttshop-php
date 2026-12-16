@@ -6,12 +6,12 @@
     "homepage": "https://github.com/cvsz/zttshop-php",
     "autoload": {
         "psr-4": {
-            "Aftwork\\TiktokShop\\": "src/"
+            "Aftwork\\\\TiktokShop\\\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "Test\\": "tests/"
+            "Test\\\\": "tests/"
         }
     },
     "authors": [
@@ -22,13 +22,14 @@
     ],
     "require-dev": {
         "phpunit/phpunit": "^9.0",
-        "vlucas/phpdotenv": "^5.3"
+        "vlucas/phpdotenv": "^5.8.1"
     },
     "require": {
-        "guzzlehttp/guzzle": "^7.0"
+        "guzzlehttp/guzzle": "^7.17.5",
+        "guzzlehttp/psr7": "^2.13.7"
     },
     "scripts": {
-        "test" : "vendor/bin/phpunit --testdox"
+        "test": "vendor/bin/phpunit --testdox"
     },
     "support": {
         "issues": "https://github.com/cvsz/zttshop-php/issues",
