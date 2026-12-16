@@ -2,7 +2,7 @@
 
 namespace Test;
 
-use PHPUnit\\Framework\\TestCase;
+use PHPUnit\Framework\TestCase;
 
 class WorkflowCredentialBoundaryTest extends TestCase
 {
@@ -31,7 +31,7 @@ class WorkflowCredentialBoundaryTest extends TestCase
             }
 
             $this->assertDoesNotMatchRegularExpression(
-                '/^\\s*(?:pull-requests|issues):\\s*write\\s*$/m',
+                '/^\s*(?:pull-requests|issues):\s*write\s*$/m',
                 $contents,
                 basename($workflowFile)
             );
